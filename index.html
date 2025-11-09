@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CricketMaster - The Ultimate Cricket Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">🏏 CricketMaster</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#batting" class="nav-link">Batting</a></li>
+                <li><a href="#bowling" class="nav-link">Bowling</a></li>
+                <li><a href="#fielding" class="nav-link">Fielding</a></li>
+                <li><a href="#rules" class="nav-link">Rules</a></li>
+                <li><a href="#ai-analytics" class="nav-link">AI Analytics</a></li>
+                <li><a href="#player-stats" class="nav-link">Player Stats</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <img src="https://pplx-res.cloudinary.com/image/upload/v1755445324/pplx_project_search_images/a34c97052d5a935d5759ac9412cec7c3afb8ae44.png" alt="Cricket Stadium" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span class="title-line">The Ultimate</span>
+                    <span class="title-line highlight">Cricket Experience</span>
+                </h1>
+                <p class="hero-subtitle">Where Tradition Meets Technology</p>
+                <p class="hero-description">Discover the art, science, and passion of cricket through comprehensive analysis, expert insights, and cutting-edge AI technology.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">Hours of Analysis</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Cricket Techniques</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="25">0</span>
+                        <span class="stat-label">AI Tools Covered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label">Player Profiles</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <button class="btn btn--primary btn--lg hero-btn">Explore Now</button>
+                    <button class="btn btn--outline btn--lg hero-btn">Watch Demo</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Batting Section -->
+    <section id="batting" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mastering the Art of Batting</h2>
+                <p class="section-description">Learn professional batting techniques and shot selection</p>
+            </div>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1758618126/pplx_project_search_images/0d374f0e889cd581246ffa7b50958caa4aedd5a7.png" alt="Cricket Batting Techniques">
+                    </div>
+                    <div class="card-content">
+                        <h3>Essential Techniques</h3>
+                        <ul class="technique-list">
+                            <li>Forward Defense - Perfect stance and grip</li>
+                            <li>Cover Drive - Timing and placement</li>
+                            <li>Pull Shot - Power hitting technique</li>
+                            <li>Cut Shot - Square of the wicket</li>
+                            <li>Sweep Shot - Playing spin bowling</li>
+                            <li>Hook Shot - Short ball techniques</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-content">
+                        <h3>Pro Tips</h3>
+                        <div class="tips-list">
+                            <div class="tip-item">
+                                <span class="tip-icon">🎯</span>
+                                <p>Maintain proper stance with balanced weight distribution</p>
+                            </div>
+                            <div class="tip-item">
+                                <span class="tip-icon">👁️</span>
+                                <p>Watch the ball from bowler's hand to bat</p>
+                            </div>
+                            <div class="tip-item">
+                                <span class="tip-icon">⚖️</span>
+                                <p>Keep your head still and eyes level</p>
+                            </div>
+                            <div class="tip-item">
+                                <span class="tip-icon">🔄</span>
+                                <p>Practice different shots against various bowling types</p>
+                            </div>
+                            <div class="tip-item">
+                                <span class="tip-icon">🤲</span>
+                                <p>Develop soft hands for better ball control</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bowling Section -->
+    <section id="bowling" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Science of Bowling</h2>
+                <p class="section-description">Master different bowling styles and techniques</p>
+            </div>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-content">
+                        <h3>Bowling Types</h3>
+                        <div class="bowling-types">
+                            <div class="bowling-type">
+                                <h4>Fast Bowling</h4>
+                                <p>Pace and aggression</p>
+                            </div>
+                            <div class="bowling-type">
+                                <h4>Swing Bowling</h4>
+                                <p>Moving the ball in air</p>
+                            </div>
+                            <div class="bowling-type">
+                                <h4>Seam Bowling</h4>
+                                <p>Movement off the pitch</p>
+                            </div>
+                            <div class="bowling-type">
+                                <h4>Spin Bowling</h4>
+                                <p>Turn and deception</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1756121893/pplx_project_search_images/30ddb496385c5d522f002156e7fdf3018c3f4e80.png" alt="Cricket Bowling Action">
+                    </div>
+                    <div class="card-content">
+                        <h3>Key Techniques</h3>
+                        <ul class="technique-list">
+                            <li>Smooth run-up and rhythm</li>
+                            <li>Perfect bowling action and release</li>
+                            <li>Consistent line and length</li>
+                            <li>Variation in pace and spin</li>
+                            <li>Reading the pitch conditions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fielding Section -->
+    <section id="fielding" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dynamic Fielding Excellence</h2>
+                <p class="section-description">Essential fielding skills and positioning</p>
+            </div>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1757216239/pplx_project_search_images/6f339b31d9a447b9642078c7da49208054836c91.png" alt="Wicket Keeper">
+                    </div>
+                    <div class="card-content">
+                        <h3>Field Positions</h3>
+                        <div class="field-positions">
+                            <span class="position-tag">Slip</span>
+                            <span class="position-tag">Point</span>
+                            <span class="position-tag">Cover</span>
+                            <span class="position-tag">Mid-wicket</span>
+                            <span class="position-tag">Long-on</span>
+                            <span class="position-tag">Fine-leg</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-content">
+                        <h3>Essential Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">🧤</div>
+                                <h4>Safe Catching</h4>
+                                <p>Proper technique for secure catches</p>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">⚡</div>
+                                <h4>Quick Reflexes</h4>
+                                <p>Fast reaction and anticipation</p>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">🎯</div>
+                                <h4>Accurate Throwing</h4>
+                                <p>Precise targeting and power</p>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">🗣️</div>
+                                <h4>Communication</h4>
+                                <p>Team coordination and support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Laws of Cricket</h2>
+                <p class="section-description">Understanding cricket rules and regulations</p>
+            </div>
+            <div class="rules-container">
+                <div class="rules-grid">
+                    <div class="rule-card">
+                        <h3>Match Formats</h3>
+                        <div class="format-list">
+                            <div class="format-item">
+                                <span class="format-name">Test Cricket</span>
+                                <span class="format-duration">5 Days</span>
+                            </div>
+                            <div class="format-item">
+                                <span class="format-name">ODI</span>
+                                <span class="format-duration">50 Overs</span>
+                            </div>
+                            <div class="format-item">
+                                <span class="format-name">T20</span>
+                                <span class="format-duration">20 Overs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rule-card">
+                        <h3>Dismissal Types</h3>
+                        <ul class="dismissal-list">
+                            <li>Bowled</li>
+                            <li>LBW (Leg Before Wicket)</li>
+                            <li>Caught</li>
+                            <li>Run Out</li>
+                            <li>Stumped</li>
+                            <li>Hit Wicket</li>
+                        </ul>
+                    </div>
+                    <div class="rule-card">
+                        <h3>Scoring System</h3>
+                        <div class="scoring-info">
+                            <div class="score-item">
+                                <span class="score-value">1-3</span>
+                                <span class="score-desc">Regular Runs</span>
+                            </div>
+                            <div class="score-item">
+                                <span class="score-value">4</span>
+                                <span class="score-desc">Boundary</span>
+                            </div>
+                            <div class="score-item">
+                                <span class="score-value">6</span>
+                                <span class="score-desc">Six</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rule-card">
+                        <h3>Extras</h3>
+                        <ul class="extras-list">
+                            <li>Wide Ball - +1 run</li>
+                            <li>No Ball - +1 run + free hit</li>
+                            <li>Bye - Runs without bat contact</li>
+                            <li>Leg Bye - Off batsman's body</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Analytics Section -->
+    <section id="ai-analytics" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">AI-Powered Cricket Analysis</h2>
+                <p class="section-description">Modern technology transforming cricket</p>
+            </div>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1758618126/pplx_project_search_images/0a4cfc04fb18e73d63e6a90e2844623e1794c1e8.png" alt="Cricket AI Technology">
+                    </div>
+                    <div class="card-content">
+                        <h3>AI Tools</h3>
+                        <div class="ai-tools">
+                            <div class="tool-item">
+                                <span class="tool-icon">📡</span>
+                                <div>
+                                    <h4>Ball Tracking</h4>
+                                    <p>Hawk-Eye technology for precise ball trajectory analysis</p>
+                                </div>
+                            </div>
+                            <div class="tool-item">
+                                <span class="tool-icon">📊</span>
+                                <div>
+                                    <h4>Performance Analysis</h4>
+                                    <p>Advanced player metrics and statistical insights</p>
+                                </div>
+                            </div>
+                            <div class="tool-item">
+                                <span class="tool-icon">🔮</span>
+                                <div>
+                                    <h4>Predictive Analytics</h4>
+                                    <p>AI-powered match outcome predictions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-content">
+                        <h3>Benefits</h3>
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">🎯</div>
+                                <h4>Enhanced Decision Making</h4>
+                                <p>AI assists coaches in strategic planning and tactical decisions</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">📈</div>
+                                <h4>Performance Tracking</h4>
+                                <p>Real-time monitoring of player performance metrics</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">🛡️</div>
+                                <h4>Injury Prevention</h4>
+                                <p>Biomechanical analysis to reduce injury risks</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">👥</div>
+                                <h4>Fan Engagement</h4>
+                                <p>Interactive insights and enhanced viewing experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Player Stats Section -->
+    <section id="player-stats" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Player Statistics Database</h2>
+                <p class="section-description">Comprehensive cricket player profiles</p>
+            </div>
+            <div class="stats-container">
+                <div class="stats-categories">
+                    <div class="category-card">
+                        <h3>Batting Statistics</h3>
+                        <div class="stat-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Average</span>
+                                <span class="metric-desc">Runs per dismissal</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Strike Rate</span>
+                                <span class="metric-desc">Scoring efficiency</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <h3>Bowling Statistics</h3>
+                        <div class="stat-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Economy Rate</span>
+                                <span class="metric-desc">Runs per over</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Average</span>
+                                <span class="metric-desc">Runs per wicket</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <h3>Fielding Statistics</h3>
+                        <div class="stat-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Catch Rate</span>
+                                <span class="metric-desc">Success percentage</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Run Outs</span>
+                                <span class="metric-desc">Direct hits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">🏏 CricketMaster</span>
+                    <p>The ultimate cricket experience combining tradition with technology</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Sections</h4>
+                        <ul>
+                            <li><a href="#batting">Batting</a></li>
+                            <li><a href="#bowling">Bowling</a></li>
+                            <li><a href="#fielding">Fielding</a></li>
+                            <li><a href="#rules">Rules</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Technology</h4>
+                        <ul>
+                            <li><a href="#ai-analytics">AI Analytics</a></li>
+                            <li><a href="#player-stats">Player Stats</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CricketMaster. Final Year Project - Modern Web Development</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
